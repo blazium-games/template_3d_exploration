@@ -100,4 +100,4 @@ func _exercise(args: Dictionary) -> Dictionary:
 	return {"ok": true, "result": rules.callv(action, call_args)}
 
 func _brief(_args: Dictionary) -> String:
-	return "Exploration. Orbit, walk, and pick up one token into a four-slot pack. A fifth item is rejected. Edit scripts/rules.gd for the rules, scenes/opener.tscn for the layout, and scripts/presenter.gd for input. Editor MCP is http://127.0.0.1:6506/mcp. Game MCP is http://127.0.0.1:6507/mcp. Tools: read_explore, reset_explore, set_halt, exercise_explore."
+	return "Exploration. Walk, leap, and pick up one token into a four-slot pack. A fifth item is rejected. Edit scripts/rules.gd for the rules, scenes/opener.tscn for the layout, and scripts/presenter.gd for input. Editor MCP is http://127.0.0.1:6506/mcp. Game MCP is http://127.0.0.1:6507/mcp. Tools: read_explore, reset_explore, set_halt, exercise_explore."
